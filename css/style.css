@@ -596,7 +596,7 @@ body {
   background-image: url('../images/section-pain.webp');
   background-size: cover;
   background-position: center top;
-  opacity: 0.22;
+  opacity: 0.40;
   pointer-events: none;
   z-index: 0;
 }
@@ -668,7 +668,7 @@ body {
   background-image: url('../images/section-how.webp');
   background-size: cover;
   background-position: center;
-  opacity: 0.22;
+  opacity: 0.40;
   pointer-events: none;
   z-index: 0;
 }
