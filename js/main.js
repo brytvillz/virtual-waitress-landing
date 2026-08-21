@@ -54,6 +54,45 @@ document.querySelectorAll('.lp-currency-btn').forEach(btn => {
   });
 });
 
+// ── Pain Carousel ────────────────────────────────────────────────────────────
+
+const painTrack  = document.querySelector('.lp-pain-track');
+const painDots   = document.querySelectorAll('.lp-pain-dot');
+const painPrev   = document.getElementById('painPrev');
+const painNext   = document.getElementById('painNext');
+let   painIndex  = 0;
+const painTotal  = painDots.length;
+
+function goPain(i) {
+  painIndex = (i + painTotal) % painTotal;
+  painTrack.style.transform = `translateX(-${painIndex * 100}%)`;
+  painDots.forEach((d, j) => d.classList.toggle('active', j === painIndex));
+}
+
+if (painPrev) painPrev.addEventListener('click', () => goPain(painIndex - 1));
+if (painNext) painNext.addEventListener('click', () => goPain(painIndex + 1));
+painDots.forEach((dot, i) => dot.addEventListener('click', () => goPain(i)));
+
+// auto-advance pain carousel every 6s
+let painAuto = setInterval(() => goPain(painIndex + 1), 6000);
+if (painTrack) {
+  painTrack.closest('.lp-pain-carousel')?.addEventListener('mouseenter', () => clearInterval(painAuto));
+  painTrack.closest('.lp-pain-carousel')?.addEventListener('mouseleave', () => {
+    painAuto = setInterval(() => goPain(painIndex + 1), 6000);
+  });
+}
+
+// ── Feature Tabs ─────────────────────────────────────────────────────────────
+
+document.querySelectorAll('.lp-feat-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.lp-feat-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.lp-feat-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    document.querySelector(`[data-panel="${tab.dataset.tab}"]`)?.classList.add('active');
+  });
+});
+
 // ── Hero Slider ──────────────────────────────────────────────────────────────
 
 const slides      = document.querySelectorAll('.hero-slide');

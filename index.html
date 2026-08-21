@@ -168,36 +168,53 @@
         <div class="lp-section-tag">Sound familiar?</div>
         <h2 class="lp-section-headline reveal">Every night, the same problems.</h2>
         <p class="lp-section-sub reveal">Restaurants, bars, clubs, and lounges across Africa lose money the same way. Here's what we see — and what we fix.</p>
-        <div class="lp-pain-grid">
-          <div class="lp-pain-card reveal">
-            <div class="lp-pain-num">01</div>
-            <h3>Customers raising hands, waiters nowhere to be found</h3>
-            <p>Guests wait 20 minutes to place a simple order. They get frustrated, they leave unhappy — and sometimes they just leave.</p>
+
+        <div class="lp-pain-carousel">
+          <div class="lp-pain-track">
+            <!-- Slide 1 -->
+            <div class="lp-pain-slide">
+              <div class="lp-pain-card">
+                <div class="lp-pain-num">01</div>
+                <h3>Customers raising hands, waiters nowhere to be found</h3>
+                <p>Guests wait 20 minutes to place a simple order. They get frustrated, they leave unhappy — and sometimes they just leave.</p>
+              </div>
+              <div class="lp-pain-card">
+                <div class="lp-pain-num">02</div>
+                <h3>Orders written on paper, wrong items delivered every night</h3>
+                <p>Your waiter writes fast, the kitchen reads slow. Complaints follow. Refunds follow. Bad reviews follow.</p>
+              </div>
+              <div class="lp-pain-card">
+                <div class="lp-pain-num">03</div>
+                <h3>You don't know what's selling — or what's wasting</h3>
+                <p>End of week, you're guessing which dishes to restock. No data, no clarity, no control over your own numbers.</p>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="lp-pain-slide">
+              <div class="lp-pain-card">
+                <div class="lp-pain-num">04</div>
+                <h3>A dish runs out and four tables still order it</h3>
+                <p>Kitchen finishes the peppersoup at 8pm. Nobody tells the floor. Three tables order it. The kitchen rejects it. The table is angry.</p>
+              </div>
+              <div class="lp-pain-card">
+                <div class="lp-pain-num">05</div>
+                <h3>No way to know which staff is performing — or who's coasting</h3>
+                <p>At the end of a busy shift, every waiter says they were working hard. You have no numbers to agree or disagree with.</p>
+              </div>
+              <div class="lp-pain-card">
+                <div class="lp-pain-num">06</div>
+                <h3>Paper menus cost money, go dirty, and go out of date</h3>
+                <p>You reprint every season. Prices change, items sell out, new dishes get added. One laminated card can't keep up.</p>
+              </div>
+            </div>
           </div>
-          <div class="lp-pain-card reveal">
-            <div class="lp-pain-num">02</div>
-            <h3>Orders written on paper, wrong items delivered every night</h3>
-            <p>Your waiter writes fast, the kitchen reads slow. Complaints follow. Refunds follow. Bad reviews follow.</p>
-          </div>
-          <div class="lp-pain-card reveal">
-            <div class="lp-pain-num">03</div>
-            <h3>You don't know what's selling — or what's wasting</h3>
-            <p>End of week, you're guessing which dishes to restock. No data, no clarity, no control over your own numbers.</p>
-          </div>
-          <div class="lp-pain-card reveal">
-            <div class="lp-pain-num">04</div>
-            <h3>A dish runs out and four tables still order it</h3>
-            <p>Kitchen finishes the peppersoup at 8pm. Nobody tells the floor. Three tables order it. The kitchen rejects it. The table is angry.</p>
-          </div>
-          <div class="lp-pain-card reveal">
-            <div class="lp-pain-num">05</div>
-            <h3>No way to know which staff is performing — or who's coasting</h3>
-            <p>At the end of a busy shift, every waiter says they were working hard. You have no numbers to agree or disagree with.</p>
-          </div>
-          <div class="lp-pain-card reveal">
-            <div class="lp-pain-num">06</div>
-            <h3>Paper menus cost money, go dirty, and go out of date</h3>
-            <p>You reprint every season. Prices change, items sell out, new dishes get added. One laminated card can't keep up.</p>
+          <div class="lp-pain-nav">
+            <button class="lp-pain-btn" id="painPrev" aria-label="Previous">&#8249;</button>
+            <div class="lp-pain-dots">
+              <button class="lp-pain-dot active" aria-label="Slide 1"></button>
+              <button class="lp-pain-dot" aria-label="Slide 2"></button>
+            </div>
+            <button class="lp-pain-btn" id="painNext" aria-label="Next">&#8250;</button>
           </div>
         </div>
       </div>
@@ -246,20 +263,31 @@
         <h2 class="lp-section-headline reveal">Built for how your venue<br />actually runs</h2>
         <p class="lp-section-sub reveal">Not just a digital menu. A complete operations system — for your customers, your staff, and you.</p>
 
-        <div class="lp-feat-group">
-          <div class="lp-feat-group-label">For your customers</div>
+        <div class="lp-feat-tabs reveal">
+          <button class="lp-feat-tab active" data-tab="customers">
+            <span class="material-symbols-outlined">smartphone</span> Customers
+          </button>
+          <button class="lp-feat-tab" data-tab="staff">
+            <span class="material-symbols-outlined">bolt</span> Staff
+          </button>
+          <button class="lp-feat-tab" data-tab="owners">
+            <span class="material-symbols-outlined">bar_chart</span> Owners
+          </button>
+        </div>
+
+        <div class="lp-feat-panel active" data-panel="customers">
           <div class="lp-feat-grid">
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">smartphone</span>
               <h3 class="lp-feat-title">Works on any phone, no app needed</h3>
               <p class="lp-feat-desc">Scan the QR, the menu opens in the browser. Android, iPhone, budget phone — it works. No download. No friction.</p>
             </div>
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">shopping_bag</span>
               <h3 class="lp-feat-title">Order from the table, track it live</h3>
               <p class="lp-feat-desc">Customers browse, add items, place their order — and then track its status from Pending to Preparing to Served, right on their phone.</p>
             </div>
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">support_agent</span>
               <h3 class="lp-feat-title">Call waiter — one tap</h3>
               <p class="lp-feat-desc">No more waving. Customers tap "Call Waiter" and your staff gets an instant alert. Table number included. No confusion.</p>
@@ -267,20 +295,19 @@
           </div>
         </div>
 
-        <div class="lp-feat-group">
-          <div class="lp-feat-group-label">For your staff</div>
+        <div class="lp-feat-panel" data-panel="staff">
           <div class="lp-feat-grid">
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">bolt</span>
               <h3 class="lp-feat-title">Live order queue for waiters</h3>
               <p class="lp-feat-desc">Waiters see every incoming order in real time. One tap to mark Preparing. One tap to mark Served. No paper, no radio, no confusion.</p>
             </div>
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">notifications_active</span>
               <h3 class="lp-feat-title">Push notifications — even screen off</h3>
               <p class="lp-feat-desc">New order? New waiter call? Your staff gets a push notification and an audio alert immediately — even when the screen is locked.</p>
             </div>
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">do_not_disturb_on</span>
               <h3 class="lp-feat-title">Mark items sold out from the floor</h3>
               <p class="lp-feat-desc">Peppersoup just finished? Waiters toggle it sold out from their phone. It disappears from the customer menu instantly — no more awkward explanations.</p>
@@ -288,28 +315,27 @@
           </div>
         </div>
 
-        <div class="lp-feat-group">
-          <div class="lp-feat-group-label">For you — the owner</div>
+        <div class="lp-feat-panel" data-panel="owners">
           <div class="lp-feat-grid">
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">bar_chart</span>
               <h3 class="lp-feat-title">Real analytics — revenue &amp; best sellers</h3>
-              <p class="lp-feat-desc">See today's orders, today's revenue, all-time totals, and your top 5 best-selling items by quantity and earnings. Know your business.</p>
+              <p class="lp-feat-desc">See today's orders, revenue, all-time totals, and your top 5 best-selling items by quantity and earnings. Know your business.</p>
             </div>
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">groups</span>
               <h3 class="lp-feat-title">Waiter performance tracking</h3>
-              <p class="lp-feat-desc">See how many orders each waiter handled today, their revenue, and their shift history. No more guessing who's pulling their weight.</p>
+              <p class="lp-feat-desc">See orders handled, revenue, and shift history per waiter. No more guessing who's pulling their weight.</p>
             </div>
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">palette</span>
               <h3 class="lp-feat-title">6 themes, your brand, your colours</h3>
-              <p class="lp-feat-desc">Choose from 6 full menu themes — Nightlife Dark to Tropical Bright. Set your accent colour, tagline, and photos. Switch themes anytime, one click.</p>
+              <p class="lp-feat-desc">Choose from 6 full menu themes — Nightlife Dark to Tropical Bright. Set your accent colour, tagline, and photos. Switch anytime.</p>
             </div>
-            <div class="lp-feat reveal">
+            <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">auto_fix_high</span>
               <h3 class="lp-feat-title">AI menu copy generator</h3>
-              <p class="lp-feat-desc">Struggling to write descriptions? Hit Generate and AI writes compelling, appetising copy for any menu item in seconds — just review and save.</p>
+              <p class="lp-feat-desc">Struggling to write descriptions? Hit Generate and AI writes compelling, appetising copy for any menu item in seconds.</p>
             </div>
           </div>
         </div>
@@ -341,7 +367,7 @@
             </div>
           </div>
 
-          <ul class="lp-ada-points">
+          <ul class="lp-ada-points lp-ada-points-grid">
             <li class="lp-ada-point reveal">
               <span class="material-symbols-outlined lp-ada-icon">waving_hand</span>
               <div>
@@ -435,27 +461,22 @@
       <div class="lp-container">
         <div class="lp-section-tag">Who it&#8217;s for</div>
         <h2 class="lp-section-headline reveal">Any venue that serves food or drinks</h2>
-        <p class="lp-section-sub reveal">The same problems exist everywhere. So does the fix.</p>
-        <div class="lp-venue-grid">
-          <div class="lp-venue-card lp-venue-1 reveal">
-            <span class="material-symbols-outlined lp-venue-icon">restaurant</span>
-            <h3>Restaurants</h3>
-            <p>Full-service dining, local eateries, fast-casual. Replace paper menus, speed up service, track what sells.</p>
+        <div class="lp-venue-chips">
+          <div class="lp-venue-chip reveal">
+            <span class="material-symbols-outlined">restaurant</span>
+            <div><strong>Restaurants</strong><span>Full-service &amp; casual dining</span></div>
           </div>
-          <div class="lp-venue-card lp-venue-2 reveal">
-            <span class="material-symbols-outlined lp-venue-icon">local_bar</span>
-            <h3>Bars &amp; Clubs</h3>
-            <p>Drinks orders fly when guests can order from their table. No queue, no shouting, no lost orders at a loud bar.</p>
+          <div class="lp-venue-chip reveal">
+            <span class="material-symbols-outlined">local_bar</span>
+            <div><strong>Bars &amp; Clubs</strong><span>Table orders without the queue</span></div>
           </div>
-          <div class="lp-venue-card lp-venue-3 reveal">
-            <span class="material-symbols-outlined lp-venue-icon">auto_awesome</span>
-            <h3>Lounges</h3>
-            <p>Upscale experience, seamless service. Your guests expect sophistication — give them an ordering experience to match.</p>
+          <div class="lp-venue-chip reveal">
+            <span class="material-symbols-outlined">auto_awesome</span>
+            <div><strong>Lounges</strong><span>Seamless upscale service</span></div>
           </div>
-          <div class="lp-venue-card lp-venue-4 reveal">
-            <span class="material-symbols-outlined lp-venue-icon">lunch_dining</span>
-            <h3>Eateries &amp; Canteens</h3>
-            <p>High volume, fast turnaround. Digital menus mean faster decisions, faster orders, faster service — and no paper waste.</p>
+          <div class="lp-venue-chip reveal">
+            <span class="material-symbols-outlined">lunch_dining</span>
+            <div><strong>Eateries &amp; Canteens</strong><span>High volume, faster orders</span></div>
           </div>
         </div>
       </div>
