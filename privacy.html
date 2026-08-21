@@ -5,165 +5,136 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy — Virtual Waitress</title>
     <meta name="description" content="Privacy Policy for Virtual Waitress — how we collect, use, and protect your data." />
+    <link rel="canonical" href="https://virtualwaitress.com/privacy" />
     <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/legal.css" />
   </head>
   <body>
 
-    <nav class="lp-nav scrolled" id="lpNav">
+    <!-- ── Navigation ── -->
+    <nav class="lp-nav" id="lpNav">
       <div class="lp-nav-inner">
         <a href="/" class="lp-logo">
           <span class="lp-logo-mark">VW</span>
           <span class="lp-logo-word">Virtual Waitress</span>
         </a>
         <div class="lp-nav-links">
-          <a href="/#how">How it works</a>
           <a href="/#features">Features</a>
           <a href="/#pricing">Pricing</a>
         </div>
-        <a href="https://app.virtualwaitress.com/signup" class="lp-nav-cta">Get Started Free</a>
+        <a href="https://dashboard.virtualwaitress.com/login" class="lp-nav-login">Login</a>
+        <a href="https://dashboard.virtualwaitress.com/signup" class="lp-nav-cta">Sign Up Free</a>
+        <button class="lp-nav-hamburger" id="lpNavHamburger" aria-label="Open navigation">&#9776;</button>
+      </div>
+      <div class="lp-mobile-menu hidden" id="lpMobileMenu">
+        <a href="/#features">Features</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="https://dashboard.virtualwaitress.com/login" class="lp-mobile-cta">Login</a>
+        <a href="https://dashboard.virtualwaitress.com/signup" class="lp-mobile-cta">Sign Up Free</a>
       </div>
     </nav>
 
-    <main class="legal-page">
-      <div class="legal-container">
+    <!-- ── Content ── -->
+    <main class="lp-legal">
+      <div class="lp-container">
+        <div class="lp-legal-inner">
+          <h1>Privacy Policy</h1>
+          <p class="lp-legal-date">Last updated: August 2026</p>
 
-        <div class="legal-header">
-          <div class="lp-section-tag">Legal</div>
-          <h1 class="legal-title">Privacy Policy</h1>
-          <p class="legal-date">Last updated: June 2026</p>
-        </div>
+          <p>NgwaNgwa Digital ("we", "us", or "our") operates Virtual Waitress. This Privacy Policy explains what personal data we collect, why we collect it, how we use it, and your rights in relation to it. We are committed to compliance with the Nigeria Data Protection Regulation (NDPR) and applicable data protection law.</p>
 
-        <div class="legal-body">
+          <h2>1. Who This Policy Applies To</h2>
+          <p>This policy applies to:</p>
+          <ul>
+            <li><strong>Restaurant owners and staff</strong> — individuals who create and manage a Virtual Waitress account ("Account Holders").</li>
+            <li><strong>Customers</strong> — individuals who scan a restaurant's QR code and interact with the customer-facing menu.</li>
+          </ul>
 
-          <p class="legal-intro">
-            Virtual Waitress is operated by NgwaNgwa Digital. We take your privacy seriously. This policy explains what data we collect, why we collect it, and how we protect it.
-          </p>
+          <h2>2. Data We Collect</h2>
 
-          <section class="legal-section">
-            <h2>1. Who This Policy Covers</h2>
-            <p>This policy covers two groups:</p>
-            <ul>
-              <li><strong>Restaurant users</strong> — owners, managers, and staff who operate a restaurant account on our platform.</li>
-              <li><strong>End users (customers)</strong> — diners who access a restaurant's digital menu by scanning a QR code. Customers do not create accounts and are not required to provide any personal information to browse the menu or place an order.</li>
-            </ul>
-          </section>
+          <p><strong>Account Holders</strong></p>
+          <ul>
+            <li>Email address and password (hashed — we never store your password in plain text).</li>
+            <li>Restaurant name, tagline, WhatsApp number, and accent colour settings.</li>
+            <li>Menu items, categories, prices, and food photos you upload.</li>
+            <li>Table configurations and staff account details.</li>
+            <li>Subscription and billing status.</li>
+            <li>Usage data — pages visited within the dashboard, feature interactions, timestamps.</li>
+          </ul>
 
-          <section class="legal-section">
-            <h2>2. Data We Collect — Restaurant Users</h2>
-            <p>When you register and operate a restaurant on Virtual Waitress, we collect:</p>
-            <ul>
-              <li><strong>Account information:</strong> Your email address and password (stored as a secure hash — we never store your password in plain text)</li>
-              <li><strong>Restaurant details:</strong> Restaurant name, tagline, accent colour, and the unique URL slug for your restaurant</li>
-              <li><strong>Menu content:</strong> Dish names, descriptions, prices, and category information that you upload</li>
-              <li><strong>Staff records:</strong> Names, roles, and hashed access codes for your registered waiter and manager accounts</li>
-              <li><strong>Order history:</strong> Records of orders placed at your restaurant, including items, quantities, prices, table numbers, and timestamps</li>
-            </ul>
-            <p>We do not collect your payment card details directly. Payment processing (for Growth and Pro subscriptions) is handled by our payment provider and is subject to their privacy policy.</p>
-          </section>
+          <p><strong>Customers (QR code users)</strong></p>
+          <ul>
+            <li>Orders placed — items, quantities, table number, and timestamp.</li>
+            <li>Waiter call requests — table number and timestamp.</li>
+            <li>We do <strong>not</strong> collect names, phone numbers, or any identifying information from customers unless they voluntarily provide it as part of an order note.</li>
+            <li>We do <strong>not</strong> use tracking cookies or advertising pixels on the customer-facing menu.</li>
+          </ul>
 
-          <section class="legal-section">
-            <h2>3. Data We Collect — Customers (End Users)</h2>
-            <p>Customers who scan a QR code and use a restaurant's digital menu do not need to create an account. We collect only:</p>
-            <ul>
-              <li><strong>Order data:</strong> Items ordered, quantities, total amount, table number, and the time the order was placed</li>
-              <li><strong>Push notification token:</strong> If you grant permission for push notifications (used only to send order status updates from the restaurant), we store a device notification token. This is not linked to any personal identity.</li>
-            </ul>
-            <p>We do not collect your name, phone number, email address, or any other identifying information unless you voluntarily provide it (e.g., by contacting us directly).</p>
-          </section>
+          <h2>3. How We Use Your Data</h2>
+          <ul>
+            <li>To create and manage your account and provide the Service.</li>
+            <li>To process and display orders between customers and your staff.</li>
+            <li>To generate analytics — revenue, best sellers, staff performance — visible only to you.</li>
+            <li>To send service-related notifications (order alerts, account emails).</li>
+            <li>To respond to support requests.</li>
+            <li>To improve the platform through aggregated, anonymised usage analysis.</li>
+            <li>To comply with legal obligations.</li>
+          </ul>
+          <p>We do <strong>not</strong> use your data for advertising. We do <strong>not</strong> sell your data or your customers' data to any third party.</p>
 
-          <section class="legal-section">
-            <h2>4. How We Use Your Data</h2>
-            <p>We use the data we collect to:</p>
-            <ul>
-              <li>Operate and maintain your restaurant account and digital menu</li>
-              <li>Display your menu to customers who scan your QR codes</li>
-              <li>Route orders from customers to the correct waiter dashboard in real time</li>
-              <li>Send push notifications to waiters when orders arrive or when a customer calls for service</li>
-              <li>Provide your manager dashboard with order history and analytics</li>
-              <li>Respond to support requests</li>
-              <li>Improve the platform over time</li>
-            </ul>
-            <p>We do not sell your data to third parties. We do not use your data for advertising.</p>
-          </section>
+          <h2>4. Data Storage and Security</h2>
+          <p>Data is stored using Supabase infrastructure, with servers located in the European Union. Supabase is SOC 2 Type II certified and employs industry-standard encryption in transit (TLS) and at rest.</p>
+          <p>Access to your account data is protected by email-and-password authentication. Passwords are hashed using bcrypt and never stored in recoverable form. We recommend enabling a strong, unique password for your account.</p>
 
-          <section class="legal-section">
-            <h2>5. Third-Party Services</h2>
-            <p>Virtual Waitress relies on the following third-party services to operate:</p>
-            <ul>
-              <li><strong>Supabase</strong> — our database and authentication provider. Your restaurant data, staff accounts, and order records are stored on Supabase infrastructure. Supabase is SOC 2 compliant. See <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase's Privacy Policy</a>.</li>
-              <li><strong>Vercel</strong> — our hosting provider. The Virtual Waitress application is served from Vercel's global infrastructure. See <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel's Privacy Policy</a>.</li>
-            </ul>
-            <p>We do not share your data with any other third parties except as required by law.</p>
-          </section>
+          <h2>5. Data Sharing</h2>
+          <p>We share data only in the following limited circumstances:</p>
+          <ul>
+            <li><strong>Service providers</strong> — Supabase (database and authentication), Google (AI features via Gemini API — only menu item text you choose to send for AI copy generation). These providers are bound by data processing agreements.</li>
+            <li><strong>Legal requirements</strong> — if required by Nigerian law, court order, or lawful government request.</li>
+            <li><strong>Business transfer</strong> — if the business is acquired or merges, users will be notified and the new owner will be bound by this policy.</li>
+          </ul>
 
-          <section class="legal-section">
-            <h2>6. Data Retention</h2>
-            <ul>
-              <li><strong>Restaurant accounts:</strong> Data is retained for as long as your account is active. If you close your account, we retain your data for 30 days before permanent deletion to allow for recovery.</li>
-              <li><strong>Order records:</strong> Stored indefinitely by default to support your analytics. You may request deletion of historical order data at any time.</li>
-              <li><strong>Customer push notification tokens:</strong> Stored until a customer revokes browser notification permission, at which point the token becomes inactive.</li>
-            </ul>
-          </section>
+          <h2>6. Data Retention</h2>
+          <ul>
+            <li>Account data is retained while your account is active.</li>
+            <li>On account deletion, data is purged within 30 days. You may request an export before deletion.</li>
+            <li>Anonymised, aggregated analytics data (no personal identifiers) may be retained indefinitely to improve the platform.</li>
+          </ul>
 
-          <section class="legal-section">
-            <h2>7. Security</h2>
-            <p>We take reasonable technical measures to protect your data, including:</p>
-            <ul>
-              <li>All connections to Virtual Waitress use HTTPS encryption</li>
-              <li>Passwords are hashed using industry-standard algorithms — never stored in plain text</li>
-              <li>Staff access codes are stored as secure hashes</li>
-              <li>Access to the database is restricted by role-based policies (Row Level Security)</li>
-              <li>API keys and service credentials are stored as environment secrets, never in source code</li>
-            </ul>
-            <p>No system is perfectly secure. If you believe your account has been compromised, contact us immediately.</p>
-          </section>
+          <h2>7. Your Rights</h2>
+          <p>Under the NDPR and applicable law, you have the right to:</p>
+          <ul>
+            <li><strong>Access</strong> — request a copy of the personal data we hold about you.</li>
+            <li><strong>Correction</strong> — request correction of inaccurate data.</li>
+            <li><strong>Deletion</strong> — request deletion of your account and personal data.</li>
+            <li><strong>Portability</strong> — request your data in a structured, machine-readable format.</li>
+            <li><strong>Objection</strong> — object to processing where we rely on legitimate interests.</li>
+          </ul>
+          <p>To exercise any of these rights, email us at <a href="mailto:support@virtualwaitress.com">support@virtualwaitress.com</a>. We will respond within 30 days.</p>
 
-          <section class="legal-section">
-            <h2>8. Your Rights</h2>
-            <p>As a restaurant user, you have the right to:</p>
-            <ul>
-              <li>Access the data we hold about you and your restaurant</li>
-              <li>Correct inaccurate data</li>
-              <li>Request deletion of your account and associated data</li>
-              <li>Export your menu and order history</li>
-            </ul>
-            <p>To exercise any of these rights, contact us at <a href="mailto:support@virtualwaitress.com">support@virtualwaitress.com</a>.</p>
-          </section>
+          <h2>8. Cookies</h2>
+          <p>The marketing website (virtualwaitress.com) uses only essential cookies — session management and navigation state. No advertising or analytics cookies are set on visitors. The dashboard uses authentication cookies required to maintain your logged-in session. The customer-facing menu sets no cookies of any kind.</p>
 
-          <section class="legal-section">
-            <h2>9. Cookies</h2>
-            <p>Virtual Waitress does not use tracking or advertising cookies. We use browser localStorage and sessionStorage to store your session token and cached menu data locally on your device. This data never leaves your device and is not accessible to us.</p>
-          </section>
+          <h2>9. Children's Privacy</h2>
+          <p>The Service is intended for use by businesses and their adult staff. We do not knowingly collect personal data from individuals under 18. If you believe a minor has submitted data, contact us immediately and we will delete it.</p>
 
-          <section class="legal-section">
-            <h2>10. Children</h2>
-            <p>Virtual Waitress is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, contact us and we will delete it.</p>
-          </section>
+          <h2>10. Changes to This Policy</h2>
+          <p>We may update this policy from time to time. Material changes will be communicated to Account Holders by email at least 7 days before they take effect. The "Last updated" date at the top of this page will always reflect the most recent version.</p>
 
-          <section class="legal-section">
-            <h2>11. Changes to This Policy</h2>
-            <p>We may update this Privacy Policy from time to time. We will notify restaurant users of material changes by email or in-app notice. The "last updated" date at the top of this page reflects the most recent revision.</p>
-          </section>
-
-          <section class="legal-section">
-            <h2>12. Contact</h2>
-            <p>For any privacy questions or data requests, contact us at:</p>
-            <p>
-              <strong>NgwaNgwa Digital</strong><br />
-              Email: <a href="mailto:support@virtualwaitress.com">support@virtualwaitress.com</a><br />
-              WhatsApp: +234 707 607 7265
-            </p>
-          </section>
-
+          <h2>11. Contact Us</h2>
+          <p>For any privacy-related questions, requests, or concerns:</p>
+          <ul>
+            <li>Email: <a href="mailto:support@virtualwaitress.com">support@virtualwaitress.com</a></li>
+            <li>WhatsApp: +234 707 607 7265</li>
+          </ul>
         </div>
       </div>
     </main>
 
+    <!-- ── Footer ── -->
     <footer class="lp-footer">
       <div class="lp-container">
         <div class="lp-footer-inner">
@@ -172,9 +143,12 @@
               <span class="lp-logo-mark">VW</span>
               <span class="lp-logo-word">Virtual Waitress</span>
             </a>
-            <p class="lp-footer-tagline">The digital upgrade your restaurant deserves.</p>
+            <p class="lp-footer-tagline">The digital upgrade your venue deserves.</p>
           </div>
           <nav class="lp-footer-nav">
+            <a href="/">Home</a>
+            <a href="/#features">Features</a>
+            <a href="/#pricing">Pricing</a>
             <a href="/terms">Terms of Service</a>
             <a href="/privacy">Privacy Policy</a>
           </nav>
@@ -185,5 +159,6 @@
       </div>
     </footer>
 
+    <script src="js/main.js"></script>
   </body>
 </html>
