@@ -31,44 +31,18 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 const PRICES = {
   pro: {
-    ngn: { monthly: '9,900', '6month': '9,000', annual: '8,250' },
-    usd: { monthly: '6',     '6month': '5.50',  annual: '5'     },
+    ngn: { monthly: '3,900' },
+    usd: { monthly: '3'     },
   },
-};
-
-const TOTALS = {
-  pro: {
-    ngn: { '6month': '54,000', annual: '99,000' },
-    usd: { '6month': '33',     annual: '60'     },
-  },
-};
-
-const CYCLE_LABEL = {
-  monthly:  'per month',
-  '6month': 'per month, billed every 6 months',
-  annual:   'per month, billed annually',
-};
-
-const TOTAL_LABEL = {
-  '6month': 'total billed every 6 months',
-  annual:   'total billed annually',
 };
 
 let activeCurrency = 'ngn';
-let activeCycle    = 'monthly';
 
 function updatePrices() {
   const sym = activeCurrency === 'ngn' ? '₦' : '$';
   document.querySelectorAll('.lp-price-sym').forEach(el => el.textContent = sym);
-  const pEl  = document.getElementById('pricePro');
-  const pcEl = document.getElementById('cyclePro');
-  const ptEl = document.getElementById('totalPro');
-
-  if (pEl)  pEl.textContent  = PRICES.pro[activeCurrency][activeCycle];
-  if (pcEl) pcEl.textContent = CYCLE_LABEL[activeCycle];
-
-  const showTotal = activeCycle !== 'monthly';
-  if (ptEl) ptEl.textContent = showTotal ? sym + TOTALS.pro[activeCurrency][activeCycle] + ' ' + TOTAL_LABEL[activeCycle] : '';
+  const pEl = document.getElementById('pricePro');
+  if (pEl) pEl.textContent = PRICES.pro[activeCurrency].monthly;
 }
 
 document.querySelectorAll('.lp-currency-btn').forEach(btn => {
@@ -76,15 +50,6 @@ document.querySelectorAll('.lp-currency-btn').forEach(btn => {
     document.querySelectorAll('.lp-currency-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     activeCurrency = btn.dataset.currency;
-    updatePrices();
-  });
-});
-
-document.querySelectorAll('.lp-cycle-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.lp-cycle-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    activeCycle = btn.dataset.cycle;
     updatePrices();
   });
 });

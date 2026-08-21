@@ -1023,6 +1023,10 @@ body {
   margin: 40px auto 0;
 }
 
+.lp-plans-2 {
+  max-width: 860px;
+}
+
 .lp-plans-3 {
   grid-template-columns: repeat(3, 1fr);
   max-width: 1060px;
@@ -1129,6 +1133,13 @@ body {
   font-weight: 600;
   margin-bottom: 24px;
   min-height: 1.2em;
+}
+
+.lp-plan-trial-note {
+  font-size: 0.82rem;
+  color: #3ECC8A;
+  font-weight: 600;
+  margin-bottom: 24px;
 }
 
 .lp-plan-features {
@@ -1387,19 +1398,12 @@ body {
     grid-template-columns: 1fr 1fr;
   }
 
-  .lp-plans {
-    grid-template-columns: 1fr;
-    max-width: 400px;
-  }
-
-  .lp-plans-3 {
-    grid-template-columns: 1fr;
-    max-width: 400px;
-  }
-
+  .lp-plans,
+  .lp-plans-2,
+  .lp-plans-3,
   .lp-plans-4 {
     grid-template-columns: 1fr;
-    max-width: 400px;
+    max-width: 420px;
   }
 
   .lp-cycle-tabs {
