@@ -1095,6 +1095,52 @@ body {
 }
 
 /* ──────────────────────────────────────────────
+   STAFF SECTION
+────────────────────────────────────────────── */
+.lp-staff {
+  padding: 100px 0;
+  background: var(--lp-surface-2);
+}
+
+.lp-staff-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.lp-staff-item {
+  display: flex;
+  gap: 1.1rem;
+  align-items: flex-start;
+  background: rgba(240, 230, 211, 0.04);
+  border: 1px solid var(--lp-border-s);
+  border-radius: var(--lp-radius);
+  padding: 1.5rem;
+}
+
+.lp-staff-icon {
+  font-size: 1.6rem;
+  color: var(--lp-orange);
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.lp-staff-item h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--lp-cream);
+  margin-bottom: 0.4rem;
+  line-height: 1.4;
+}
+
+.lp-staff-item p {
+  font-size: 0.875rem;
+  color: var(--lp-cream-dim);
+  line-height: 1.65;
+}
+
+/* ──────────────────────────────────────────────
    PRICING
 ────────────────────────────────────────────── */
 .lp-pricing {
@@ -1504,6 +1550,13 @@ body {
 
 .lp-footer-bottom a:hover { color: var(--lp-orange); }
 
+.lp-footer-legal {
+  font-size: 0.72rem;
+  color: rgba(240, 230, 211, 0.28);
+  margin-top: 6px;
+  letter-spacing: 0.03em;
+}
+
 /* ──────────────────────────────────────────────
    RESPONSIVE
 ────────────────────────────────────────────── */
@@ -1810,6 +1863,10 @@ body {
 .lp-legal a:hover { text-decoration: underline; }
 
 @media (max-width: 900px) {
+  .lp-staff-grid {
+    grid-template-columns: 1fr;
+  }
+
   .slide-content {
     padding: 0 40px;
   }
