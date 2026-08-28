@@ -1,3 +1,39 @@
+/* ── Self-hosted fonts ──────────────────────────────────────────── */
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('../fonts/PlusJakartaSans-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('../fonts/PlusJakartaSans-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url('../fonts/CormorantGaramond-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url('../fonts/CormorantGaramond-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* ── Virtual Waitress Landing Page ─────────────────────────────── */
 
 :root {
@@ -15,8 +51,8 @@
   --lp-border:      rgba(240, 230, 211, 0.07);
   --lp-border-s:    rgba(240, 230, 211, 0.14);
   --lp-green:       #3ECC8A;
-  --lp-font:        'DM Sans', system-ui, sans-serif;
-  --lp-serif:       'Playfair Display', Georgia, serif;
+  --lp-font:        'Plus Jakarta Sans', system-ui, sans-serif;
+  --lp-serif:       'Cormorant Garamond', Georgia, serif;
   --lp-max:         1120px;
   --lp-radius:      16px;
 }
@@ -87,30 +123,14 @@ body {
 .lp-logo {
   display: flex;
   align-items: center;
-  gap: 10px;
   text-decoration: none;
   flex-shrink: 0;
 }
 
-.lp-logo-mark {
-  width: 34px;
-  height: 34px;
-  background: var(--lp-orange);
-  border-radius: 9px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.7rem;
-  font-weight: 800;
-  color: #fff;
-  letter-spacing: 0.04em;
-}
-
-.lp-logo-word {
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: var(--lp-cream);
-  letter-spacing: -0.01em;
+.lp-logo-img {
+  height: 28px;
+  width: auto;
+  display: block;
 }
 
 .lp-nav-links {
@@ -347,7 +367,7 @@ body {
 .slide-headline {
   font-family: var(--lp-serif);
   font-size: clamp(2.8rem, 6vw, 5rem);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.06;
   letter-spacing: -0.03em;
   color: var(--lp-cream);
@@ -562,7 +582,7 @@ body {
 .lp-section-headline {
   font-family: var(--lp-serif);
   font-size: clamp(1.9rem, 3.8vw, 3rem);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.12;
   letter-spacing: -0.02em;
   color: var(--lp-cream);
@@ -631,7 +651,7 @@ body {
 .lp-pain-num {
   font-family: var(--lp-serif);
   font-size: 0.75rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.14em;
   color: var(--lp-orange);
   margin-bottom: 16px;
@@ -1349,6 +1369,12 @@ body {
   font-size: 0.82rem;
   color: #3ECC8A;
   font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.lp-plan-annual-note {
+  font-size: 0.78rem;
+  color: var(--lp-muted);
   margin-bottom: 24px;
 }
 
@@ -1484,7 +1510,7 @@ body {
 .lp-cta-headline {
   font-family: var(--lp-serif);
   font-size: clamp(1.6rem, 3vw, 2.4rem);
-  font-weight: 800;
+  font-weight: 700;
   color: var(--lp-cream);
   letter-spacing: -0.02em;
   line-height: 1.15;
@@ -1815,7 +1841,7 @@ body {
 .lp-legal h1 {
   font-family: var(--lp-serif);
   font-size: 2.4rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--lp-cream);
   letter-spacing: -0.02em;
   margin-bottom: 8px;
