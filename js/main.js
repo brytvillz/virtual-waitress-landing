@@ -31,8 +31,8 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 const PRICES = {
   pro: {
-    ngn: { monthly: '3,900' },
-    usd: { monthly: '3'     },
+    ngn: { monthly: '9,900' },
+    usd: { monthly: '9'     },
   },
 };
 

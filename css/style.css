@@ -1468,6 +1468,74 @@ body {
 
 .lp-pricing-note strong { color: var(--lp-cream-dim); }
 
+.lp-plan-custom-note {
+  font-size: 0.82rem;
+  color: var(--lp-gold);
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* ──────────────────────────────────────────────
+   FAQ
+────────────────────────────────────────────── */
+
+.lp-faq {
+  padding: 80px 0;
+}
+
+.lp-faq-list {
+  margin-top: 40px;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lp-faq-item {
+  background: var(--lp-surface);
+  border: 1px solid var(--lp-border-s);
+  border-radius: var(--lp-radius);
+  overflow: hidden;
+}
+
+.lp-faq-item summary {
+  padding: 20px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--lp-cream);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  user-select: none;
+}
+
+.lp-faq-item summary::-webkit-details-marker { display: none; }
+
+.lp-faq-item summary::after {
+  content: '+';
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: var(--lp-muted);
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.lp-faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.lp-faq-item p {
+  padding: 0 24px 20px;
+  font-size: 0.9rem;
+  color: var(--lp-muted);
+  line-height: 1.7;
+  border-top: 1px solid var(--lp-border);
+  padding-top: 16px;
+}
+
 /* ──────────────────────────────────────────────
    CTA BAND
 ────────────────────────────────────────────── */

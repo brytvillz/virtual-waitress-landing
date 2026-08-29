@@ -23,20 +23,58 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "Virtual Waitress",
-      "url": "https://virtualwaitress.com",
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web",
-      "description": "Digital menu, waiter alerts, and business analytics for restaurants, bars, and lounges — powered by a QR code at every table.",
-      "offers": {
-        "@type": "Offer",
-        "price": "3900",
-        "priceCurrency": "NGN"
-      },
-      "provider": {
+      "operatingSystem": "Web browser",
+      "url": "https://virtualwaitress.com",
+      "description": "Order and service management for restaurants, bars, lounges and clubs. Customers order by QR code, staff see every order on a station screen, and owners get live analytics and waiter performance tracking.",
+      "publisher": {
         "@type": "Organization",
-        "name": "Virtual Waitress",
-        "url": "https://virtualwaitress.com"
-      }
+        "name": "Ngwangwa Digital Systems",
+        "legalName": "NGWANGWA DIGITAL SYSTEMS LTD",
+        "identifier": "RC 9791913",
+        "url": "https://ngwangwadigital.com",
+        "email": "support@virtualwaitress.com",
+        "telephone": "+2347018814381",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "No. 4 F.O. Ajene Avenue, Abubor, Nnewichi",
+          "addressLocality": "Nnewi",
+          "addressRegion": "Anambra State",
+          "addressCountry": "NG"
+        }
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Pro — monthly",
+          "price": "9900",
+          "priceCurrency": "NGN",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "9900",
+            "priceCurrency": "NGN",
+            "billingDuration": 1,
+            "billingIncrement": 1,
+            "unitCode": "MON"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro — annual",
+          "price": "99000",
+          "priceCurrency": "NGN",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "99000",
+            "priceCurrency": "NGN",
+            "billingDuration": 12,
+            "billingIncrement": 1,
+            "unitCode": "MON"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ]
     }
     </script>
   </head>
@@ -303,14 +341,14 @@
               <p class="lp-feat-desc">Waiters see every incoming order in real time. One tap to mark Preparing. One tap to mark Served. No paper, no radio, no confusion.</p>
             </div>
             <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">notifications_active</span>
-              <h3 class="lp-feat-title">Push notifications — even screen off</h3>
-              <p class="lp-feat-desc">New order? New waiter call? Your staff gets a push notification and an audio alert immediately — even when the screen is locked.</p>
+              <span class="material-symbols-outlined lp-feat-icon">monitor</span>
+              <h3 class="lp-feat-title">Station Screen — every order, instantly visible</h3>
+              <p class="lp-feat-desc">New order? Waiter call? It appears instantly on the Station Screen at your service point, with an audio alert. No phones on the floor. Staff phones stay optional, if you want them.</p>
             </div>
             <div class="lp-feat">
               <span class="material-symbols-outlined lp-feat-icon">do_not_disturb_on</span>
               <h3 class="lp-feat-title">Mark items sold out from the floor</h3>
-              <p class="lp-feat-desc">Peppersoup just finished? Waiters toggle it sold out from their phone. It disappears from the customer menu instantly — no more awkward explanations.</p>
+              <p class="lp-feat-desc">Peppersoup just finished? Toggle it sold out from the Station Screen or your phone — it disappears from the customer menu instantly. No more awkward explanations.</p>
             </div>
           </div>
         </div>
@@ -525,6 +563,20 @@
       </div>
     </section>
 
+    <!-- ── FAQ ─────────────────────────────────────────────────────── -->
+    <section class="lp-faq" id="faq">
+      <div class="lp-container">
+        <div class="lp-section-tag">FAQ</div>
+        <h2 class="lp-section-headline reveal">Common questions</h2>
+        <div class="lp-faq-list">
+          <details class="lp-faq-item reveal">
+            <summary>What do I need to run the Station Screen?</summary>
+            <p>Any screen with a web browser &mdash; a tablet, a spare phone, a monitor or a smart TV at your service point. Most venues already have something that works. We will help you set it up.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- ── Pricing ───────────────────────────────────────────────── -->
     <section class="lp-pricing" id="pricing">
       <div class="lp-container">
@@ -576,6 +628,7 @@
               <span class="lp-plan-amount lp-plan-custom">Custom</span>
             </div>
             <p class="lp-plan-cycle">tailored to your operation</p>
+            <p class="lp-plan-custom-note">Hotels, multi-outlet venues and catering &mdash; talk to us.</p>
             <ul class="lp-plan-features">
               <li class="lp-feat-on">Everything in Pro</li>
               <li class="lp-feat-on">Multiple locations</li>
