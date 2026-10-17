@@ -1,677 +1,171 @@
 <!doctype html>
+<!-- CANONICAL HOST: https://www.virtualwaitress.com
+     To move to ngwadocket.com: search-and-replace this value in
+     index.html, faq.html, privacy.html, terms.html, sitemap.xml,
+     robots.txt, and the JSON-LD block below. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Virtual Waitress — Digital Operations for Restaurants, Bars &amp; Lounges</title>
-    <meta name="description" content="Stop losing money to missed orders, paper menus, and guesswork. Virtual Waitress gives your venue a live digital menu, instant waiter alerts, and real business analytics — from a QR code at every table." />
-    <meta property="og:title" content="Virtual Waitress — Digital Operations for Restaurants, Bars &amp; Lounges" />
-    <meta property="og:description" content="Stop losing money to missed orders and guesswork. Built for African restaurants, bars, clubs, lounges and eateries." />
-    <meta property="og:image" content="images/hero-slide-5.jpg" />
-    <link rel="canonical" href="https://virtualwaitress.com" />
-    <meta property="og:url" content="https://virtualwaitress.com" />
+    <title>Ngwa Docket — The docket, without the paper</title>
+    <meta name="description" content="Ngwa Docket lets your waiters take orders on a tablet at the table. The order lands on your screen the second they send it, with their name and the time on it." />
+    <link rel="canonical" href="https://www.virtualwaitress.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ngwa Docket" />
+    <meta property="og:title" content="Ngwa Docket — The docket, without the paper" />
+    <meta property="og:description" content="Ngwa Docket lets your waiters take orders on a tablet at the table. The order lands on your screen the second they send it, with their name and the time on it." />
+    <meta property="og:url" content="https://www.virtualwaitress.com/" />
+    <!-- og:image: replace with 1200x630 branded image at this path once produced -->
+    <meta property="og:image" content="https://www.virtualwaitress.com/images/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
     <link rel="preload" href="fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="preload" href="images/hero-slide-1.webp" as="image" fetchpriority="high" />
+    <script defer src="/_vercel/insights/script.js"></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "Virtual Waitress",
+      "name": "Ngwa Docket",
+      "url": "https://www.virtualwaitress.com",
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web browser",
-      "url": "https://virtualwaitress.com",
-      "description": "Order and service management for restaurants, bars, lounges and clubs. Customers order by QR code, staff see every order on a station screen, and owners get live analytics and waiter performance tracking.",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "9900",
+        "priceCurrency": "NGN",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "9900",
+          "priceCurrency": "NGN",
+          "unitText": "MON"
+        }
+      },
       "publisher": {
         "@type": "Organization",
-        "name": "Ngwangwa Digital Systems",
-        "legalName": "NGWANGWA DIGITAL SYSTEMS LTD",
-        "identifier": "RC 9791913",
-        "url": "https://ngwangwadigital.com",
+        "name": "Ngwangwa Digital Systems Ltd",
         "email": "support@virtualwaitress.com",
-        "telephone": "+2347018814381",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "No. 4 F.O. Ajene Avenue, Abubor, Nnewichi",
-          "addressLocality": "Nnewi",
+          "streetAddress": "No. 4 F.O. Ajene Avenue, Abubor, Nnewichi, Nnewi",
           "addressRegion": "Anambra State",
           "addressCountry": "NG"
         }
-      },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Pro — monthly",
-          "price": "9900",
-          "priceCurrency": "NGN",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "9900",
-            "priceCurrency": "NGN",
-            "billingDuration": 1,
-            "billingIncrement": 1,
-            "unitCode": "MON"
-          },
-          "availability": "https://schema.org/InStock"
-        },
-        {
-          "@type": "Offer",
-          "name": "Pro — annual",
-          "price": "99000",
-          "priceCurrency": "NGN",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "99000",
-            "priceCurrency": "NGN",
-            "billingDuration": 12,
-            "billingIncrement": 1,
-            "unitCode": "MON"
-          },
-          "availability": "https://schema.org/InStock"
-        }
-      ]
+      }
     }
     </script>
   </head>
   <body>
 
-    <!-- ── Navigation ──────────────────────────────────────────── -->
+    <!-- Navigation -->
     <nav class="lp-nav" id="lpNav">
       <div class="lp-nav-inner">
         <a href="/" class="lp-logo">
-          <img src="images/logo-white.svg" alt="Virtual Waitress" class="lp-logo-img" />
+          <span class="lp-wordmark">Ngwa <span class="lp-wordmark-accent">Docket</span></span>
         </a>
-        <div class="lp-nav-links">
-          <a href="#problem">Problems we solve</a>
-          <a href="#how">How it works</a>
-          <a href="#features">Features</a>
-          <a href="#pricing">Pricing</a>
-          <a href="/faq">FAQ</a>
-        </div>
-        <a href="https://dashboard.virtualwaitress.com/login" class="lp-nav-login">Login</a>
-        <a href="https://dashboard.virtualwaitress.com/signup" class="lp-nav-cta">Sign Up Free</a>
-        <button class="lp-nav-hamburger" id="lpNavHamburger" aria-label="Open navigation">&#9776;</button>
-      </div>
-      <div class="lp-mobile-menu hidden" id="lpMobileMenu">
-        <a href="#problem">Problems we solve</a>
-        <a href="#how">How it works</a>
-        <a href="#features">Features</a>
-        <a href="#pricing">Pricing</a>
-        <a href="/faq">FAQ</a>
-        <a href="https://dashboard.virtualwaitress.com/login" class="lp-mobile-cta">Login</a>
-        <a href="https://dashboard.virtualwaitress.com/signup" class="lp-mobile-cta">Sign Up Free</a>
+        <a href="https://wa.me/2347018814381" target="_blank" rel="noopener noreferrer" class="lp-nav-cta">Message us</a>
       </div>
     </nav>
 
-    <!-- ── Hero Slider ────────────────────────────────────────── -->
-    <section class="lp-hero-slider" id="home">
-
-      <!-- Slide 1: Frustrated customer -->
-      <div class="hero-slide slide-1">
-        <div class="slide-bg"></div>
-        <div class="slide-overlay overlay-left"></div>
-        <div class="slide-content content-left">
-          <div class="slide-eyebrow">For restaurants, bars, lounges &amp; eateries across Africa</div>
-          <h1 class="slide-headline">She's been waiting<br><em>15 minutes.</em></h1>
-          <p class="slide-sub">Her order is still in her head. Your waiter's hands are full. Somewhere between them, money walks out the door.</p>
-          <div class="slide-actions">
-            <a href="https://dashboard.virtualwaitress.com/signup" class="lp-btn-primary">See how we fix it &rarr;</a>
-            <a href="https://dashboard.virtualwaitress.com/signup" class="lp-btn-ghost-slide">Start free trial</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 2: Overwhelmed waiter -->
-      <div class="hero-slide slide-2">
-        <div class="slide-bg"></div>
-        <div class="slide-overlay overlay-right"></div>
-        <div class="slide-content content-right">
-          <div class="slide-eyebrow">Staff management &amp; live orders</div>
-          <h1 class="slide-headline">One waiter.<br>Eight tables.<br><em>Now possible.</em></h1>
-          <p class="slide-sub">When your staff is stretched thin, orders get missed, guests get frustrated, and the reviews show it. We fix the system underneath.</p>
-          <div class="slide-actions">
-            <a href="https://dashboard.virtualwaitress.com/signup" class="lp-btn-primary">Give your team a better system &rarr;</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 3: Owner with receipts -->
-      <div class="hero-slide slide-3">
-        <div class="slide-bg"></div>
-        <div class="slide-overlay overlay-dark"></div>
-        <div class="slide-content content-center">
-          <div class="slide-eyebrow">Business analytics &amp; insights</div>
-          <h1 class="slide-headline">What actually sold<br><em>last night?</em></h1>
-          <p class="slide-sub">If your answer is paper slips and guesswork, you're running blind. Virtual Waitress gives you real numbers — best sellers, revenue, and staff performance — in real time.</p>
-          <div class="slide-actions slide-actions-center">
-            <a href="https://dashboard.virtualwaitress.com/signup" class="lp-btn-primary">See your business clearly &rarr;</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 4: QR scan -->
-      <div class="hero-slide slide-4">
-        <div class="slide-bg"></div>
-        <div class="slide-overlay overlay-glass-left"></div>
-        <div class="slide-content content-left">
-          <div class="slide-eyebrow">Customer experience</div>
-          <h1 class="slide-headline">Scan. Browse.<br>Order. <em>Done.</em></h1>
-          <p class="slide-sub">No app. No printer. No confusion. Works on any phone at your restaurant, bar, club, lounge, or eatery — the moment a customer sits down.</p>
-          <div class="slide-actions">
-            <a href="https://dashboard.virtualwaitress.com/signup" class="lp-btn-primary">Get started free &rarr;</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 5: Analytics owner -->
-      <div class="hero-slide slide-5">
-        <div class="slide-bg"></div>
-        <div class="slide-overlay overlay-left-warm"></div>
-        <div class="slide-content content-left">
-          <div class="slide-eyebrow slide-eyebrow-green"><span class="material-symbols-outlined eyebrow-icon">check_circle</span> Real-time analytics &amp; performance</div>
-          <h1 class="slide-headline">Now you know<br>exactly <em>what's working.</em></h1>
-          <p class="slide-sub">Best sellers, waiter performance, daily revenue — all on one screen. Run your restaurant, bar, or lounge with data, not instinct.</p>
-          <div class="slide-actions">
-            <a href="https://dashboard.virtualwaitress.com/signup" class="lp-btn-primary">Get started free &rarr;</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Navigation arrows -->
-      <button class="hero-arrow hero-prev" id="heroPrev" aria-label="Previous slide">&#8249;</button>
-      <button class="hero-arrow hero-next" id="heroNext" aria-label="Next slide">&#8250;</button>
-
-      <!-- Dot indicators -->
-      <div class="hero-dots">
-        <button class="hero-dot" aria-label="Slide 1"></button>
-        <button class="hero-dot" aria-label="Slide 2"></button>
-        <button class="hero-dot" aria-label="Slide 3"></button>
-        <button class="hero-dot" aria-label="Slide 4"></button>
-        <button class="hero-dot" aria-label="Slide 5"></button>
-      </div>
-
-      <!-- Progress bar -->
-      <div class="hero-progress-wrap">
-        <div class="hero-progress" id="heroProgress"></div>
-      </div>
-
-    </section>
-
-    <!-- ── Pain Section ───────────────────────────────────────── -->
-    <section class="lp-pain" id="problem">
-      <div class="lp-container">
-        <div class="lp-section-tag">Sound familiar?</div>
-        <h2 class="lp-section-headline reveal">Every night, the same problems.</h2>
-        <p class="lp-section-sub reveal">Restaurants, bars, clubs, and lounges across Africa lose money the same way. Here's what we see — and what we fix.</p>
-
-        <div class="lp-pain-carousel">
-          <div class="lp-pain-track">
-            <!-- Slide 1 -->
-            <div class="lp-pain-slide">
-              <div class="lp-pain-card">
-                <div class="lp-pain-num">01</div>
-                <h3>Customers raising hands, waiters nowhere to be found</h3>
-                <p>Guests wait 20 minutes to place a simple order. They get frustrated, they leave unhappy — and sometimes they just leave.</p>
-              </div>
-              <div class="lp-pain-card">
-                <div class="lp-pain-num">02</div>
-                <h3>Orders written on paper, wrong items delivered every night</h3>
-                <p>Your waiter writes fast, the kitchen reads slow. Complaints follow. Refunds follow. Bad reviews follow.</p>
-              </div>
-              <div class="lp-pain-card">
-                <div class="lp-pain-num">03</div>
-                <h3>You don't know what's selling — or what's wasting</h3>
-                <p>End of week, you're guessing which dishes to restock. No data, no clarity, no control over your own numbers.</p>
-              </div>
-            </div>
-            <!-- Slide 2 -->
-            <div class="lp-pain-slide">
-              <div class="lp-pain-card">
-                <div class="lp-pain-num">04</div>
-                <h3>A dish runs out and four tables still order it</h3>
-                <p>Kitchen finishes the peppersoup at 8pm. Nobody tells the floor. Three tables order it. The kitchen rejects it. The table is angry.</p>
-              </div>
-              <div class="lp-pain-card">
-                <div class="lp-pain-num">05</div>
-                <h3>No way to know which staff is performing — or who's coasting</h3>
-                <p>At the end of a busy shift, every waiter says they were working hard. You have no numbers to agree or disagree with.</p>
-              </div>
-              <div class="lp-pain-card">
-                <div class="lp-pain-num">06</div>
-                <h3>Paper menus cost money, go dirty, and go out of date</h3>
-                <p>You reprint every season. Prices change, items sell out, new dishes get added. One laminated card can't keep up.</p>
-              </div>
-            </div>
-          </div>
-          <div class="lp-pain-nav">
-            <button class="lp-pain-btn" id="painPrev" aria-label="Previous">&#8249;</button>
-            <div class="lp-pain-dots">
-              <button class="lp-pain-dot active" aria-label="Slide 1"></button>
-              <button class="lp-pain-dot" aria-label="Slide 2"></button>
-            </div>
-            <button class="lp-pain-btn" id="painNext" aria-label="Next">&#8250;</button>
-          </div>
-        </div>
+    <!-- Block 1: Hero -->
+    <section class="lp-hero">
+      <div class="lp-hero-content">
+        <h1 class="lp-hero-headline reveal">The docket, without the paper.</h1>
+        <p class="lp-hero-sub reveal">Your waiters take the order at the table on a tablet. It lands on your screen the second they send it, with their name and the time on it.</p>
+        <a href="https://wa.me/2347018814381?text=Hi%2C+I+would+like+to+see+Ngwa+Docket+working." target="_blank" rel="noopener noreferrer" class="lp-btn-primary lp-btn-large reveal">See it working</a>
       </div>
     </section>
 
-    <!-- ── How it works ───────────────────────────────────────── -->
-    <section class="lp-how" id="how">
+    <!-- Block 2: How it works -->
+    <section class="lp-how">
       <div class="lp-container">
-        <div class="lp-section-tag">Simple setup</div>
-        <h2 class="lp-section-headline reveal">From signup to first order<br />in under an hour</h2>
         <div class="lp-steps">
+
           <div class="lp-step reveal">
-            <div class="lp-step-num-bg">01</div>
-            <div class="lp-step-body">
-              <span class="material-symbols-outlined lp-step-icon">menu_book</span>
-              <h3 class="lp-step-title">Sign up &amp; build your menu</h3>
-              <p class="lp-step-desc">Create your account, add your dishes, prices, and photos. Mark what's available today. Changes go live instantly — no reprinting, no waiting.</p>
-            </div>
+            <span class="lp-step-num-bg" aria-hidden="true">1</span>
+            <h3 class="lp-step-title">At the table.</h3>
+            <p class="lp-step-desc">The waiter taps the order. Ten seconds, no writing.</p>
           </div>
-          <div class="lp-step-line"></div>
+
+          <div class="lp-step-line" role="presentation"></div>
+
           <div class="lp-step reveal">
-            <div class="lp-step-num-bg">02</div>
-            <div class="lp-step-body">
-              <span class="material-symbols-outlined lp-step-icon">qr_code_2</span>
-              <h3 class="lp-step-title">Print your QR table cards</h3>
-              <p class="lp-step-desc">One QR code per table. We generate print-ready table cards for you. Place them on every table and you're done — customers scan and your menu opens instantly.</p>
-            </div>
+            <span class="lp-step-num-bg" aria-hidden="true">2</span>
+            <h3 class="lp-step-title">On your screen.</h3>
+            <p class="lp-step-desc">It appears the moment he sends it, with his name and the time on it, so you can see your floor from anywhere.</p>
           </div>
-          <div class="lp-step-line"></div>
+
+          <div class="lp-step-line" role="presentation"></div>
+
           <div class="lp-step reveal">
-            <div class="lp-step-num-bg">03</div>
-            <div class="lp-step-body">
-              <span class="material-symbols-outlined lp-step-icon">bolt</span>
-              <h3 class="lp-step-title">Go live — and stay in control</h3>
-              <p class="lp-step-desc">Customers scan, browse, and order. Waiters get live alerts. Your kitchen knows what's coming. You see revenue, best sellers, and staff performance from one dashboard.</p>
-            </div>
+            <span class="lp-step-num-bg" aria-hidden="true">3</span>
+            <h3 class="lp-step-title">At close.</h3>
+            <p class="lp-step-desc">One screen shows what every waiter sold.</p>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- ── Features ────────────────────────────────────────────── -->
-    <section class="lp-features" id="features">
+    <!-- Block 3: The end of the night -->
+    <section class="lp-night">
       <div class="lp-container">
-        <div class="lp-section-tag">Everything included</div>
-        <h2 class="lp-section-headline reveal">Built for how your venue<br />actually runs</h2>
-        <p class="lp-section-sub reveal">Not just a digital menu. A complete operations system — for your customers, your staff, and you.</p>
-
-        <div class="lp-feat-tabs reveal">
-          <button class="lp-feat-tab active" data-tab="customers">
-            <span class="material-symbols-outlined">smartphone</span> Customers
-          </button>
-          <button class="lp-feat-tab" data-tab="staff">
-            <span class="material-symbols-outlined">bolt</span> Staff
-          </button>
-          <button class="lp-feat-tab" data-tab="owners">
-            <span class="material-symbols-outlined">bar_chart</span> Owners
-          </button>
+        <div class="lp-night-inner">
+          <h2 class="reveal">Stop calling your waiters one by one.</h2>
+          <p class="reveal">Right now, closing means sitting with each waiter, going through dockets, working out who is short. It takes an hour and it still comes down to arguing over paper.</p>
+          <p class="reveal">Every order on Ngwa Docket already carries a waiter&#8217;s name and a timestamp. At close you open one screen and the numbers are already there.</p>
         </div>
-
-        <div class="lp-feat-panel active" data-panel="customers">
-          <div class="lp-feat-grid">
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">smartphone</span>
-              <h3 class="lp-feat-title">Works on any phone, no app needed</h3>
-              <p class="lp-feat-desc">Scan the QR, the menu opens in the browser. Android, iPhone, budget phone — it works. No download. No friction.</p>
-            </div>
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">shopping_bag</span>
-              <h3 class="lp-feat-title">Order from the table, track it live</h3>
-              <p class="lp-feat-desc">Customers browse, add items, place their order — and then track its status from Pending to Preparing to Served, right on their phone.</p>
-            </div>
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">support_agent</span>
-              <h3 class="lp-feat-title">Call waiter — one tap</h3>
-              <p class="lp-feat-desc">No more waving. Customers tap "Call Waiter" and your staff gets an instant alert. Table number included. No confusion.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="lp-feat-panel" data-panel="staff">
-          <div class="lp-feat-grid">
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">bolt</span>
-              <h3 class="lp-feat-title">Live order queue for waiters</h3>
-              <p class="lp-feat-desc">Waiters see every incoming order in real time. One tap to mark Preparing. One tap to mark Served. No paper, no radio, no confusion.</p>
-            </div>
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">monitor</span>
-              <h3 class="lp-feat-title">Station Screen — every order, instantly visible</h3>
-              <p class="lp-feat-desc">New order? Waiter call? It appears instantly on the Station Screen at your service point, with an audio alert. No phones on the floor. Staff phones stay optional, if you want them.</p>
-            </div>
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">do_not_disturb_on</span>
-              <h3 class="lp-feat-title">Mark items sold out from the floor</h3>
-              <p class="lp-feat-desc">Peppersoup just finished? Toggle it sold out from the Station Screen or your phone — it disappears from the customer menu instantly. No more awkward explanations.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="lp-feat-panel" data-panel="owners">
-          <div class="lp-feat-grid">
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">bar_chart</span>
-              <h3 class="lp-feat-title">Real analytics — revenue &amp; best sellers</h3>
-              <p class="lp-feat-desc">See today's orders, revenue, all-time totals, and your top 5 best-selling items by quantity and earnings. Know your business.</p>
-            </div>
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">groups</span>
-              <h3 class="lp-feat-title">Waiter performance tracking</h3>
-              <p class="lp-feat-desc">See orders handled, revenue, and shift history per waiter. No more guessing who's pulling their weight.</p>
-            </div>
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">palette</span>
-              <h3 class="lp-feat-title">6 themes, your brand, your colours</h3>
-              <p class="lp-feat-desc">Choose from 6 full menu themes — Nightlife Dark to Tropical Bright. Set your accent colour, tagline, and photos. Switch anytime.</p>
-            </div>
-            <div class="lp-feat">
-              <span class="material-symbols-outlined lp-feat-icon">auto_fix_high</span>
-              <h3 class="lp-feat-title">AI menu copy generator</h3>
-              <p class="lp-feat-desc">Struggling to write descriptions? Hit Generate and AI writes compelling, appetising copy for any menu item in seconds.</p>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
-    <!-- ── Meet Ada ─────────────────────────────────────────────── -->
-    <section class="lp-ada" id="ada">
+    <!-- Block 4: Menu scanning -->
+    <section class="lp-menuscan">
       <div class="lp-container">
-        <div class="lp-section-tag">The experience</div>
-        <h2 class="lp-section-headline reveal">Meet Ada — your customers'<br>digital host</h2>
-        <p class="lp-section-sub reveal">The moment someone scans your QR code, Ada is there. She welcomes each table by number, helps guests explore your menu, and makes ordering feel warm and personal — not like filling out a form.</p>
-
-        <div class="lp-ada-layout">
-          <div class="lp-ada-visual reveal">
-            <div class="lp-ada-phone">
-              <div class="lp-ada-notch"></div>
-              <img src="images/ada.png" alt="Ada — Virtual Waitress character" class="lp-ada-char" />
-              <div class="lp-ada-speech">
-                <span>Hi! Welcome to table 5 👋</span>
-                <span>What are you feeling today? I can show you our best sellers.</span>
-              </div>
-              <div class="lp-ada-phone-bar">
-                <div class="lp-ada-phone-dot" style="background:#C41E3A"></div>
-                <div class="lp-ada-phone-dot" style="background:#4a4a4a"></div>
-                <div class="lp-ada-phone-dot" style="background:#4a4a4a"></div>
-              </div>
-            </div>
-          </div>
-
-          <ul class="lp-ada-points lp-ada-points-grid">
-            <li class="lp-ada-point reveal">
-              <span class="material-symbols-outlined lp-ada-icon">waving_hand</span>
-              <div>
-                <h3>Warm welcome at every table</h3>
-                <p>Ada greets customers the moment they scan — by table number, with personality. A human touch no paper menu can give.</p>
-              </div>
-            </li>
-            <li class="lp-ada-point reveal">
-              <span class="material-symbols-outlined lp-ada-icon">menu_book</span>
-              <div>
-                <h3>Guides them through the menu</h3>
-                <p>She highlights categories, surfaces best sellers, and keeps the ordering flow smooth — from browse to "Place Order" in seconds.</p>
-              </div>
-            </li>
-            <li class="lp-ada-point reveal">
-              <span class="material-symbols-outlined lp-ada-icon">support_agent</span>
-              <div>
-                <h3>"Call Waiter" — right from her screen</h3>
-                <p>When a customer needs help, one tap sends an instant alert to your staff with the exact table number. No shouting, no waving.</p>
-              </div>
-            </li>
-            <li class="lp-ada-point reveal">
-              <span class="material-symbols-outlined lp-ada-icon">diversity_3</span>
-              <div>
-                <h3>5 character variants — one per theme</h3>
-                <p>Each menu theme brings a different character that matches the vibe — café, street food, heritage, luxury, or tropical. Your style, your character.</p>
-              </div>
-            </li>
-          </ul>
+        <div class="lp-menuscan-inner">
+          <h2 class="reveal">Your customers can still scan the menu.</h2>
+          <p class="reveal">Each table has a code. A customer scans it and sees your menu and prices on his own phone, and he can call the waiter with one tap. Nothing is printed and nothing is out of date.</p>
         </div>
       </div>
     </section>
 
-    <!-- ── Menu Themes ───────────────────────────────────────────── -->
-    <section class="lp-themes" id="themes">
+    <!-- Block 5: Price and pilot -->
+    <section class="lp-pilot">
       <div class="lp-container">
-        <div class="lp-section-tag">Menu design</div>
-        <h2 class="lp-section-headline reveal">Six themes. One click to switch.</h2>
-        <p class="lp-section-sub reveal">Every theme is a complete design system — colours, character, and feel — that transforms your customer menu instantly. Switch anytime from your settings dashboard.</p>
-
-        <div class="lp-theme-strip">
-          <div class="lp-theme-card reveal">
-            <div class="lp-theme-preview"><span class="lp-theme-aa">Aa</span><div class="lp-theme-bar"></div></div>
-            <div class="lp-theme-label-wrap">
-              <div class="lp-theme-label">Nightlife Dark</div>
-              <div class="lp-theme-desc">Near-black &middot; Crimson &middot; Bold</div>
-            </div>
-          </div>
-          <div class="lp-theme-card reveal">
-            <div class="lp-theme-preview"><span class="lp-theme-aa">Aa</span><div class="lp-theme-bar"></div></div>
-            <div class="lp-theme-label-wrap">
-              <div class="lp-theme-label">Caf&eacute; Light</div>
-              <div class="lp-theme-desc">Warm cream &middot; Forest green</div>
-            </div>
-          </div>
-          <div class="lp-theme-card reveal">
-            <div class="lp-theme-preview"><span class="lp-theme-aa">Aa</span><div class="lp-theme-bar"></div></div>
-            <div class="lp-theme-label-wrap">
-              <div class="lp-theme-label">Street Energy</div>
-              <div class="lp-theme-desc">Deep navy &middot; Vibrant orange</div>
-            </div>
-          </div>
-          <div class="lp-theme-card reveal">
-            <div class="lp-theme-preview"><span class="lp-theme-aa">Aa</span><div class="lp-theme-bar"></div></div>
-            <div class="lp-theme-label-wrap">
-              <div class="lp-theme-label">Heritage Gold</div>
-              <div class="lp-theme-desc">Dark forest &middot; Rich gold</div>
-            </div>
-          </div>
-          <div class="lp-theme-card reveal">
-            <div class="lp-theme-preview"><span class="lp-theme-aa">Aa</span><div class="lp-theme-bar"></div></div>
-            <div class="lp-theme-label-wrap">
-              <div class="lp-theme-label">Pure Luxury</div>
-              <div class="lp-theme-desc">Near-black &middot; Champagne gold</div>
-            </div>
-          </div>
-          <div class="lp-theme-card reveal">
-            <div class="lp-theme-preview"><span class="lp-theme-aa">Aa</span><div class="lp-theme-bar"></div></div>
-            <div class="lp-theme-label-wrap">
-              <div class="lp-theme-label">Tropical Bright</div>
-              <div class="lp-theme-desc">Mint white &middot; Vivid green</div>
-            </div>
-          </div>
-        </div>
-        <p class="lp-themes-note reveal">Plus a <strong>Custom</strong> option — use your own brand colour on a dark base.</p>
-      </div>
-    </section>
-
-    <!-- ── Who it's for ─────────────────────────────────────────── -->
-    <section class="lp-venues" id="venues">
-      <div class="lp-container">
-        <div class="lp-section-tag">Who it&#8217;s for</div>
-        <h2 class="lp-section-headline reveal">Any venue that serves food or drinks</h2>
-        <div class="lp-venue-grid">
-          <div class="lp-venue-card lp-venue-1 reveal">
-            <span class="material-symbols-outlined lp-venue-icon">restaurant</span>
-            <h3>Restaurants</h3>
-            <p>Full-service dining, local eateries, fast-casual. Replace paper menus, speed up service, track what sells.</p>
-          </div>
-          <div class="lp-venue-card lp-venue-2 reveal">
-            <span class="material-symbols-outlined lp-venue-icon">local_bar</span>
-            <h3>Bars &amp; Clubs</h3>
-            <p>Drinks orders fly when guests can order from their table. No queue, no shouting, no lost orders at a loud bar.</p>
-          </div>
-          <div class="lp-venue-card lp-venue-3 reveal">
-            <span class="material-symbols-outlined lp-venue-icon">auto_awesome</span>
-            <h3>Lounges</h3>
-            <p>Upscale experience, seamless service. Your guests expect sophistication — give them an ordering experience to match.</p>
-          </div>
-          <div class="lp-venue-card lp-venue-4 reveal">
-            <span class="material-symbols-outlined lp-venue-icon">lunch_dining</span>
-            <h3>Eateries &amp; Canteens</h3>
-            <p>High volume, fast turnaround. Digital menus mean faster decisions, faster orders, faster service — and no paper waste.</p>
-          </div>
+        <h2 class="reveal">&#8358;9,900 per month, per venue. First 14 days free.</h2>
+        <p class="lp-pilot-trial reveal">14-day free trial &middot; No credit card required</p>
+        <p class="reveal"><strong>Ngwa Docket is in limited pilot.</strong> We are running it with a small number of bars and lounges before we open it to everyone. If you run a venue and want to be one of them, message us. We will send you an access code and set it up ourselves.</p>
+        <div class="lp-pilot-cta reveal">
+          <a href="https://wa.me/2347018814381" target="_blank" rel="noopener noreferrer" class="lp-btn-primary lp-btn-large">Message us on WhatsApp</a>
         </div>
       </div>
     </section>
 
-    <!-- ── For Your Staff ─────────────────────────────────────────── -->
-    <section class="lp-staff" id="staff">
-      <div class="lp-container">
-        <div class="lp-section-tag">For your staff</div>
-        <h2 class="lp-section-headline reveal">Your waiter can only be in one place at a time.<br>Now they don&rsquo;t have to be.</h2>
-        <p class="lp-section-sub reveal">Virtual Waitress doesn&rsquo;t replace your staff. It makes each one more capable.</p>
-        <div class="lp-staff-grid">
-          <div class="lp-staff-item reveal">
-            <span class="material-symbols-outlined lp-staff-icon">check_circle</span>
-            <div>
-              <h3>Fewer forgotten orders</h3>
-              <p>Every request is captured the moment it&rsquo;s made &mdash; no relying on memory, no rushed notes.</p>
-            </div>
-          </div>
-          <div class="lp-staff-item reveal">
-            <span class="material-symbols-outlined lp-staff-icon">visibility</span>
-            <div>
-              <h3>Fewer trips back to confirm</h3>
-              <p>Customers see their order status live. Your waiter isn&rsquo;t answering &ldquo;where&rsquo;s my food?&rdquo; every five minutes.</p>
-            </div>
-          </div>
-          <div class="lp-staff-item reveal">
-            <span class="material-symbols-outlined lp-staff-icon">timeline</span>
-            <div>
-              <h3>Less blame, less confusion</h3>
-              <p>Every action is timestamped. When something goes wrong, the record is clear &mdash; no guesswork, no arguments.</p>
-            </div>
-          </div>
-          <div class="lp-staff-item reveal">
-            <span class="material-symbols-outlined lp-staff-icon">star</span>
-            <div>
-              <h3>Good work gets noticed</h3>
-              <p>Managers see which orders each waiter handled. Hard work is visible &mdash; not just whoever speaks loudest at the end of a shift.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Pricing ───────────────────────────────────────────────── -->
-    <section class="lp-pricing" id="pricing">
-      <div class="lp-container">
-        <div class="lp-section-tag">Pricing</div>
-        <h2 class="lp-section-headline reveal">Simple, honest pricing</h2>
-        <p class="lp-section-sub reveal">Start free. Upgrade when your business is ready to grow.</p>
-
-        <!-- Currency toggle -->
-        <div class="lp-pricing-controls reveal">
-          <div class="lp-currency-toggle">
-            <button class="lp-currency-btn active" data-currency="ngn">&#8358; NGN</button>
-            <button class="lp-currency-btn" data-currency="usd">$ USD</button>
-          </div>
-        </div>
-
-        <div class="lp-plans lp-plans-2">
-
-          <!-- Pro -->
-          <div class="lp-plan lp-plan-growth reveal">
-            <div class="lp-plan-popular">14-day free trial included</div>
-            <div class="lp-plan-tier">Pro</div>
-            <div class="lp-plan-price-row">
-              <span class="lp-plan-currency lp-price-sym">&#8358;</span>
-              <span class="lp-plan-amount" id="pricePro">9,900</span>
-            </div>
-            <p class="lp-plan-cycle">per month &mdash; cancel anytime</p>
-            <p class="lp-plan-annual-note">or &#8358;99,000/year &mdash; save &#8358;19,800</p>
-            <p class="lp-plan-trial-note">Try free for 14 days. No credit card required.</p>
-            <ul class="lp-plan-features">
-              <li class="lp-feat-on">Unlimited tables &amp; menu items</li>
-              <li class="lp-feat-on">Unlimited staff accounts</li>
-              <li class="lp-feat-on">Live order dashboard</li>
-              <li class="lp-feat-on">Full analytics, revenue &amp; best sellers</li>
-              <li class="lp-feat-on">Full waiter performance &amp; history</li>
-              <li class="lp-feat-on">Web push notifications</li>
-              <li class="lp-feat-on">QR code generation &amp; card printing</li>
-              <li class="lp-feat-on">AI description generator</li>
-              <li class="lp-feat-on">6 menu themes + custom design</li>
-              <li class="lp-feat-on">Custom branding &amp; accent colour</li>
-              <li class="lp-feat-on">Priority support</li>
-            </ul>
-            <a href="https://dashboard.virtualwaitress.com/signup" class="lp-plan-btn lp-plan-btn-pro">Start your free trial &rarr;</a>
-          </div>
-
-          <!-- Custom -->
-          <div class="lp-plan lp-plan-enterprise reveal">
-            <div class="lp-plan-tier">Custom</div>
-            <div class="lp-plan-price-row">
-              <span class="lp-plan-amount lp-plan-custom">Custom</span>
-            </div>
-            <p class="lp-plan-cycle">tailored to your operation</p>
-            <p class="lp-plan-custom-note">Hotels, multi-outlet venues and catering &mdash; talk to us.</p>
-            <ul class="lp-plan-features">
-              <li class="lp-feat-on">Everything in Pro</li>
-              <li class="lp-feat-on">Multiple locations</li>
-              <li class="lp-feat-on">Fully custom features &amp; integrations</li>
-              <li class="lp-feat-on">Dedicated onboarding &amp; training</li>
-              <li class="lp-feat-on">White-label branding</li>
-              <li class="lp-feat-on">API access</li>
-              <li class="lp-feat-on">Dedicated account manager</li>
-            </ul>
-            <a href="mailto:support@virtualwaitress.com?subject=Virtual%20Waitress%20Custom%20Plan%20Enquiry" class="lp-plan-btn lp-plan-btn-ghost">Talk to us</a>
-          </div>
-
-        </div>
-        <p class="lp-pricing-note">Questions? <a href="https://wa.me/2347018814381" target="_blank" rel="noopener noreferrer">WhatsApp us</a> &mdash; <strong>+234 701 881 4381</strong></p>
-      </div>
-    </section>
-
-    <!-- ── CTA Banner ────────────────────────────────────────────── -->
-    <section class="lp-cta-band">
-      <div class="lp-cta-band-glow"></div>
-      <div class="lp-container">
-        <div class="lp-cta-inner reveal">
-          <img src="images/ada.png" alt="Ada" class="lp-cta-ada" />
-          <div class="lp-cta-text">
-            <h2 class="lp-cta-headline">Your competitors are still doing it the old way.<br>That&#8217;s your advantage.</h2>
-            <p class="lp-cta-sub">Setup takes less than an hour. Your customers will notice the difference today.</p>
-            <a href="https://dashboard.virtualwaitress.com/signup" class="lp-btn-primary lp-btn-large">Get Your Venue Online &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Footer ────────────────────────────────────────────────── -->
+    <!-- Footer -->
     <footer class="lp-footer">
       <div class="lp-container">
         <div class="lp-footer-inner">
           <div class="lp-footer-brand">
             <a href="/" class="lp-logo">
-              <img src="images/logo-white.svg" alt="Virtual Waitress" class="lp-logo-img" />
+              <span class="lp-wordmark">Ngwa <span class="lp-wordmark-accent">Docket</span></span>
             </a>
-            <p class="lp-footer-tagline">The digital upgrade your venue deserves.</p>
+            <address class="lp-footer-address">
+              No. 4 F.O. Ajene Avenue, Abubor,<br />Nnewichi, Nnewi, Anambra State
+            </address>
+            <p class="lp-footer-contact">
+              <a href="tel:+2347018814381">+234 701 881 4381</a> &middot;
+              <a href="mailto:support@virtualwaitress.com">support@virtualwaitress.com</a>
+            </p>
           </div>
-          <nav class="lp-footer-nav">
-            <a href="#problem">Problems we solve</a>
-            <a href="#how">How it works</a>
-            <a href="#features">Features</a>
-            <a href="#pricing">Pricing</a>
+          <nav class="lp-footer-nav" aria-label="Footer navigation">
             <a href="/faq">FAQ</a>
-            <a href="/terms">Terms of Service</a>
-            <a href="/privacy">Privacy Policy</a>
+            <a href="/privacy">Privacy</a>
+            <a href="/terms">Terms</a>
+            <a href="https://dashboard.virtualwaitress.com/login">Login</a>
           </nav>
         </div>
         <div class="lp-footer-bottom">
-          <p>&#169; 2026 Virtual Waitress &middot; Built by <a href="https://ngwangwadigital.com" target="_blank" rel="noopener noreferrer">Ngwangwa Digital Systems</a></p>
-          <p class="lp-footer-legal">NGWANGWA DIGITAL SYSTEMS LTD &middot; RC 9791913</p>
+          <p>Built by <a href="https://ngwangwadigital.com" target="_blank" rel="noopener noreferrer">Ngwangwa Digital Systems Ltd</a>, RC 9791913</p>
         </div>
       </div>
     </footer>
