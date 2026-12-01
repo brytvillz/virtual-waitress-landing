@@ -31,17 +31,38 @@
       "url": "https://www.virtualwaitress.com",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
-      "offers": {
-        "@type": "Offer",
-        "price": "9900",
-        "priceCurrency": "NGN",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "9900",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "NGN"
+        },
+        {
+          "@type": "Offer",
+          "name": "Standard",
+          "price": "10000",
           "priceCurrency": "NGN",
-          "unitText": "MON"
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "10000",
+            "priceCurrency": "NGN",
+            "unitText": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Group",
+          "price": "25000",
+          "priceCurrency": "NGN",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "25000",
+            "priceCurrency": "NGN",
+            "unitText": "MON"
+          }
         }
-      },
+      ],
       "publisher": {
         "@type": "Organization",
         "name": "Ngwangwa Digital Systems Ltd",
@@ -129,15 +150,93 @@
       </div>
     </section>
 
-    <!-- Block 5: Price and pilot -->
+    <!-- Block 5: Pilot -->
     <section class="lp-pilot">
       <div class="lp-container">
-        <h2 class="reveal">&#8358;9,900 per month, per venue. First 14 days free.</h2>
-        <p class="lp-pilot-trial reveal">14-day free trial &middot; No credit card required</p>
+        <h2 class="reveal">Know what your bar actually took last night.</h2>
+        <p class="lp-pilot-lead reveal">Every order, every tab, every waiter, on the record. Your waiters take orders on their phones. You see the money.</p>
         <p class="reveal"><strong>Virtual Waitress is in limited pilot.</strong> We are running it with a small number of bars and lounges before we open it to everyone. If you run a venue and want to be one of them, message us. We will send you an access code and set it up ourselves.</p>
         <div class="lp-pilot-cta reveal">
           <a href="https://wa.me/2347018814381" target="_blank" rel="noopener noreferrer" class="lp-btn-primary lp-btn-large">Message us on WhatsApp</a>
         </div>
+      </div>
+    </section>
+
+    <!-- Block 6: Pricing (display only; no signup, every button goes to WhatsApp) -->
+    <section class="lp-pricing" id="pricing" aria-labelledby="pricingHeading">
+      <div class="lp-container">
+        <h2 id="pricingHeading" class="reveal">What it costs</h2>
+        <p class="lp-pricing-intro reveal">We are onboarding a small number of venues at a time. Message us and we will set you up. Here is what it will cost when you do.</p>
+
+        <div class="lp-term reveal" role="group" aria-label="Billing period">
+          <button type="button" class="lp-term-btn" data-term="1" aria-pressed="true">Monthly</button>
+          <button type="button" class="lp-term-btn" data-term="6" aria-pressed="false">6 months<span class="lp-term-save">save 10%</span></button>
+          <button type="button" class="lp-term-btn" data-term="12" aria-pressed="false">12 months<span class="lp-term-save">save 20%</span></button>
+        </div>
+
+        <div class="lp-plans">
+
+          <article class="lp-plan reveal">
+            <h3 class="lp-plan-name">Free</h3>
+            <p class="lp-plan-venues">One venue</p>
+            <div class="lp-plan-price">
+              <span class="lp-plan-amount">&#8358;0</span>
+              <span class="lp-plan-period">forever</span>
+            </div>
+            <ul class="lp-plan-features">
+              <li>Unlimited waiters, menu items and tables</li>
+              <li>Everything works</li>
+              <li>See the last 7 days of records</li>
+              <li class="lp-plan-feature-no">No support</li>
+            </ul>
+            <a href="https://wa.me/2347018814381" target="_blank" rel="noopener noreferrer" class="lp-btn-primary lp-plan-btn">Message us on WhatsApp</a>
+          </article>
+
+          <article class="lp-plan reveal">
+            <h3 class="lp-plan-name">Standard</h3>
+            <p class="lp-plan-venues">One venue</p>
+            <div class="lp-plan-price" data-plan-price
+                 data-price-1="&#8358;10,000" data-price-6="&#8358;54,000" data-price-12="&#8358;96,000"
+                 data-monthly-6="&#8358;9,000" data-monthly-12="&#8358;8,000">
+              <span class="lp-plan-amount" data-amount>&#8358;10,000</span>
+              <span class="lp-plan-period" data-period>per month</span>
+              <span class="lp-plan-badge" data-badge hidden></span>
+              <span class="lp-plan-effective" data-effective hidden></span>
+            </div>
+            <ul class="lp-plan-features">
+              <li class="lp-plan-feature-head">Everything in Free, plus:</li>
+              <li>Your full history</li>
+              <li>Monthly records</li>
+              <li>A report for each waiter</li>
+              <li>WhatsApp support</li>
+            </ul>
+            <a href="https://wa.me/2347018814381" target="_blank" rel="noopener noreferrer" class="lp-btn-primary lp-plan-btn">Message us on WhatsApp</a>
+          </article>
+
+          <article class="lp-plan lp-plan-featured reveal">
+            <span class="lp-plan-flag">Recommended</span>
+            <h3 class="lp-plan-name">Group</h3>
+            <p class="lp-plan-venues">Up to five venues</p>
+            <div class="lp-plan-price" data-plan-price
+                 data-price-1="&#8358;25,000" data-price-6="&#8358;135,000" data-price-12="&#8358;240,000"
+                 data-monthly-6="&#8358;22,500" data-monthly-12="&#8358;20,000">
+              <span class="lp-plan-amount" data-amount>&#8358;25,000</span>
+              <span class="lp-plan-period" data-period>per month</span>
+              <span class="lp-plan-badge" data-badge hidden></span>
+              <span class="lp-plan-effective" data-effective hidden></span>
+            </div>
+            <ul class="lp-plan-features">
+              <li class="lp-plan-feature-head">Everything in Standard, plus:</li>
+              <li>All your branches on one dashboard</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="https://wa.me/2347018814381" target="_blank" rel="noopener noreferrer" class="lp-btn-primary lp-plan-btn">Message us on WhatsApp</a>
+          </article>
+
+        </div>
+
+        <p class="lp-pricing-note reveal">Every venue starts with 14 days of everything unlocked. After that it stays free, with the last 7 days of records.</p>
+        <p class="lp-pricing-more reveal">More than five venues? <a href="https://wa.me/2347018814381" target="_blank" rel="noopener noreferrer">Message us.</a></p>
       </div>
     </section>
 
